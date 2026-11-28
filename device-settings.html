@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071329">
+  <title>Device Settings | Unbound Devices</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Unbound Devices support home">
+      <span class="brand-mark" aria-hidden="true">
+        <span class="material-symbols-rounded">devices</span>
+      </span>
+      <span class="brand-name">unbound<span>devices</span></span>
+    </a>
+
+    <a class="header-link" href="phone-support.html">
+      <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+      Phone support
+    </a>
+  </header>
+
+  <main class="settings-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Support home</a>
+      <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+      <a href="phone-support.html">Phone support</a>
+      <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+      <span aria-current="page">Device settings</span>
+    </nav>
+
+    <section class="settings-intro">
+      <span class="page-icon" aria-hidden="true">
+        <span class="material-symbols-rounded">settings</span>
+      </span>
+      <p class="eyebrow">PHONE SUPPORT</p>
+      <h1>Device <span>settings</span></h1>
+      <p class="hero-description">
+        Choose a topic to find instructions and tips for your phone.
+      </p>
+    </section>
+
+    <section class="guides-section" aria-labelledby="guides-title">
+      <div class="guides-heading">
+        <h2 id="guides-title">Browse settings guides</h2>
+        <p>Select a topic to learn more.</p>
+      </div>
+
+      <div class="guide-grid">
+
+        <a class="guide-card" href="network-settings.html">
+          <span class="guide-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">wifi</span>
+          </span>
+          <span class="guide-content">
+            <span class="guide-title">Network &amp; internet</span>
+            <span class="guide-description">
+              Wi-Fi, mobile data, and connection settings.
+            </span>
+          </span>
+          <span class="material-symbols-rounded guide-arrow" aria-hidden="true">
+            arrow_forward
+          </span>
+        </a>
+
+        <a class="guide-card" href="privacy-settings.html">
+          <span class="guide-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">security</span>
+          </span>
+          <span class="guide-content">
+            <span class="guide-title">Privacy &amp; security</span>
+            <span class="guide-description">
+              Screen locks, permissions, and security options.
+            </span>
+          </span>
+          <span class="material-symbols-rounded guide-arrow" aria-hidden="true">
+            arrow_forward
+          </span>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Unbound Devices</span>
+    <span>Here to help you stay connected.</span>
+  </footer>
+</body>
+</html>

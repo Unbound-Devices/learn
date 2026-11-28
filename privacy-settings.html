@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071329">
+  <title>Privacy &amp; Security | Unbound Devices</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Unbound Devices support home">
+      <span class="brand-mark" aria-hidden="true">
+        <span class="material-symbols-rounded">devices</span>
+      </span>
+      <span class="brand-name">unbound<span>devices</span></span>
+    </a>
+
+    <a class="header-link" href="device-settings.html">
+      <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+      Device settings
+    </a>
+  </header>
+
+  <main class="settings-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Support home</a>
+      <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+      <a href="phone-support.html">Phone support</a>
+      <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+      <a href="device-settings.html">Device settings</a>
+      <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+      <span aria-current="page">Privacy &amp; security</span>
+    </nav>
+
+    <section class="settings-intro">
+      <span class="page-icon" aria-hidden="true">
+        <span class="material-symbols-rounded">security</span>
+      </span>
+      <p class="eyebrow">DEVICE SETTINGS</p>
+      <h1>Privacy <span>&amp; security</span></h1>
+      <p class="hero-description">
+        Explore settings that help you manage app access and protect your device.
+      </p>
+    </section>
+
+    <section class="network-guides" aria-label="Privacy and security guides">
+
+      <details class="network-guide" open>
+        <summary>
+          <span class="guide-icon privacy-app-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">app_settings_alt</span>
+          </span>
+          <span class="summary-copy">
+            <span class="guide-title">Review an app’s permissions</span>
+            <span class="guide-description">Choose which types of access an app can use.</span>
+          </span>
+          <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+        </summary>
+
+        <div class="guide-details">
+          <ol>
+            <li>Open <strong>Settings</strong>, then go to <strong>Apps</strong>.</li>
+            <li>Select the app you want to review.</li>
+            <li>Open <strong>Permissions</strong>.</li>
+            <li>Tap a permission and choose whether the app should have access.</li>
+          </ol>
+          <p class="security-tip">
+            <span class="material-symbols-rounded" aria-hidden="true">lightbulb</span>
+            If an app stops working after changing a permission, review that permission
+            and decide whether the app needs it for the feature you’re using.
+          </p>
+        </div>
+      </details>
+
+      <details class="network-guide">
+        <summary>
+          <span class="guide-icon privacy-toggle-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">toggle_on</span>
+          </span>
+          <span class="summary-copy">
+            <span class="guide-title">Manage Network and Sensors access</span>
+            <span class="guide-description">Check GrapheneOS’s extra app-level access controls.</span>
+          </span>
+          <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+        </summary>
+
+        <div class="guide-details">
+          <ol>
+            <li>Open <strong>Settings</strong>, then go to <strong>Apps</strong>.</li>
+            <li>Select an app and look through its available controls.</li>
+            <li>If <strong>Network</strong> or <strong>Sensors</strong> toggles are available, review whether you want that app to have access.</li>
+          </ol>
+          <p class="security-tip">
+            <span class="material-symbols-rounded" aria-hidden="true">info</span>
+            Blocking access may limit an app’s features. You can change the setting again if needed.
+          </p>
+        </div>
+      </details>
+
+      <details class="network-guide">
+        <summary>
+          <span class="guide-icon usb-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">usb</span>
+          </span>
+          <span class="summary-copy">
+            <span class="guide-title">Control USB-C connections</span>
+            <span class="guide-description">Review how the USB-C port behaves while your phone is locked.</span>
+          </span>
+          <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+        </summary>
+
+        <div class="guide-details">
+          <ol>
+            <li>Open <strong>Settings</strong>.</li>
+            <li>Go to <strong>Security</strong> → <strong>Exploit protection</strong>.</li>
+            <li>Open <strong>USB-C port</strong> and review the available modes.</li>
+            <li>Choose the mode that fits how you use USB accessories and charging.</li>
+          </ol>
+          <p class="security-tip">
+            <span class="material-symbols-rounded" aria-hidden="true">warning</span>
+            Restricting USB connections can affect data transfer and accessories.
+            Check the on-device descriptions before changing this setting.
+          </p>
+        </div>
+      </details>
+
+      <details class="network-guide">
+        <summary>
+          <span class="guide-icon lock-icon">
+            <span class="material-symbols-rounded" aria-hidden="true">lock</span>
+          </span>
+          <span class="summary-copy">
+            <span class="guide-title">Strengthen your screen lock</span>
+            <span class="guide-description">Review your lock method and what’s visible on the lock screen.</span>
+          </span>
+          <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+        </summary>
+
+        <div class="guide-details">
+          <ol>
+            <li>Open <strong>Settings</strong> and find <strong>Security &amp; Privacy</strong>.</li>
+            <li>Review your screen-lock method and update it if needed.</li>
+            <li>Check lock-screen options for notifications or other information you’d rather keep hidden.</li>
+          </ol>
+          <p class="security-tip">
+            <span class="material-symbols-rounded" aria-hidden="true">key</span>
+            Choose a lock method you can remember. Keep recovery information somewhere secure.
+          </p>
+        </div>
+      </details>
+
+      <details class="network-guide">
+  <summary>
+    <span class="guide-icon duress-icon">
+      <span class="material-symbols-rounded" aria-hidden="true">emergency</span>
+    </span>
+    <span class="summary-copy">
+      <span class="guide-title">Duress PIN and password</span>
+      <span class="guide-description">Learn what this irreversible emergency wipe feature does.</span>
+    </span>
+    <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+  </summary>
+
+  <div class="guide-details">
+    <p class="duress-warning">
+      <span class="material-symbols-rounded" aria-hidden="true">warning</span>
+      <span><strong>Important:</strong> Entering the duress PIN or password immediately and irreversibly wipes the device and installed eSIMs. Do not try it as a test. Make sure you understand the consequences before enabling it.</span>
+    </p>
+
+    <p>
+      GrapheneOS requires setting both a duress PIN and a duress password. They are
+      used at credential prompts in place of the matching type of unlock credential.
+    </p>
+
+    <ol>
+      <li>In the owner profile, open <strong>Settings</strong>.</li>
+      <li>Go to <strong>Security &amp; privacy</strong> → <strong>Device unlock</strong> → <strong>Duress Password</strong>.</li>
+      <li>Carefully read the on-device warning and follow the setup prompts if you decide to proceed.</li>
+    </ol>
+
+    <p class="security-tip">
+      <span class="material-symbols-rounded" aria-hidden="true">info</span>
+      Don’t use a code that matches your normal unlock credential or that you could enter accidentally.
+    </p>
+  </div>
+</details>
+
+<details class="network-guide">
+  <summary>
+    <span class="guide-icon reboot-icon">
+      <span class="material-symbols-rounded" aria-hidden="true">restart_alt</span>
+    </span>
+    <span class="summary-copy">
+      <span class="guide-title">Automatic reboot</span>
+      <span class="guide-description">Choose how long your locked phone waits before restarting.</span>
+    </span>
+    <span class="material-symbols-rounded summary-arrow" aria-hidden="true">expand_more</span>
+  </summary>
+
+  <div class="guide-details">
+    <p>
+      GrapheneOS can automatically reboot a locked device after a chosen period
+      without a successful unlock. After rebooting, the device requires its unlock
+      credential before it can be used.
+    </p>
+
+    <ol>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Go to <strong>Security &amp; privacy</strong> → <strong>Exploit protection</strong> → <strong>Auto reboot</strong>.</li>
+      <li>Choose a timer that suits your needs, or turn the feature off.</li>
+    </ol>
+
+    <p class="security-tip">
+      <span class="material-symbols-rounded" aria-hidden="true">info</span>
+      The default timer is 18 hours. Available settings range from 10 minutes to 72 hours, or off. Consider how often you need your phone available before choosing a shorter timer.
+    </p>
+  </div>
+</details>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Unbound Devices</span>
+    <span>Here to help you stay connected.</span>
+  </footer>
+</body>
+</html>
