@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video guide | Unbound Devices</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Unbound Devices Learn home">
+      <span class="brand-mark">U</span>
+      <span>unbound<span class="brand-light">devices</span><small>LEARN</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="index.html">← All video guides</a>
+      <a class="support-button" href="mailto:unbounddevices@duck.com">Contact support <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="watch-layout">
+    <div class="watch-main">
+      <div class="player-frame" id="player-frame">
+        <div class="player-placeholder">
+          <span class="play-icon">▶</span>
+          <p>Add your video ID in <code>app.js</code> to embed a video here.</p>
+        </div>
+      </div>
+
+      <div class="watch-title-row">
+        <div>
+          <div class="eyebrow" id="watch-category">VIDEO GUIDE</div>
+          <h1 id="watch-title">Loading guide…</h1>
+        </div>
+        <span class="duration-pill" id="watch-duration"></span>
+      </div>
+      <p class="watch-summary" id="watch-summary"></p>
+
+      <section class="info-card">
+        <h2>About this guide</h2>
+        <div class="rich-copy" id="watch-description"></div>
+      </section>
+
+      <section class="info-card">
+        <h2>Helpful links</h2>
+        <div class="resource-list" id="watch-links"></div>
+      </section>
+    </div>
+
+    <aside class="watch-sidebar">
+      <div class="sidebar-heading">
+        <div>
+          <div class="eyebrow">KEEP LEARNING</div>
+          <h2>Related guides</h2>
+        </div>
+      </div>
+      <div class="related-list" id="related-list"></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">unbounddevices<span>.ca</span></a>
+    <span>Helpful guides. Better connections.</span>
+    <span>© <span id="year"></span> Unbound Devices</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

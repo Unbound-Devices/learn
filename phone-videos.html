@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn | Unbound Devices</title>
+   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="description" content="Video guides and support from Unbound Devices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Unbound Devices Learn home">
+      <span class="brand-mark">U</span>
+      <span>unbound<span class="brand-light">devices</span><small>LEARN</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="https://unbounddevices.ca">Unbound Devices</a>
+      <a class="nav-link" href="https://unbounddevices.ca/learn">Support</a>
+      <a class="support-button" href="mailto:unbounddevices@duck.com">Contact support <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> UNBOUND DEVICES SUPPORT</div>
+        <h1>Learn at your<br><span>own pace.</span></h1>
+        <p>The complete guide to get to know your new phone. Learn about setup, apps, and more.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-device"><span class="device-screen"><span class="play-icon">▶</span></span></div>
+        <span class="art-spark spark-one">✳</span>
+        <span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE VIDEO LIBRARY</div>
+          <h2 id="library-title">Find your guide</h2>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search video guides…" aria-label="Search video guides">
+          <kbd>/</kbd>
+        </label>
+      </div>
+
+      <div class="video-grid" id="video-grid"></div>
+      <p class="no-results" id="no-results" hidden>No guides match that search. Try another title or category.</p>
+    </section>
+
+    <section class="help-banner" id="help">
+      <div class="help-icon">?</div>
+      <div>
+        <h2>Still need a hand?</h2>
+        <p>Our support team can help you find the right solution.</p>
+      </div>
+      <a class="support-button" href="mailto:unbounddevices@duck.com">Get in touch <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="https://unbounddevices.ca">unbounddevices<span>.ca</span></a>
+    <span>© <span id="year"></span> Unbound Devices</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
