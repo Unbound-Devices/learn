@@ -1,5 +1,3 @@
-// Put your MP4 files in the "videos" folder beside this file.
-// Example: videos/support.mp4
 const videos = [
   {
     id: "Intro",
@@ -11,29 +9,16 @@ const videos = [
       "New to your device? This guide walks through the basics, from using quick settings to navigating the Android system as well as a quick overview of Settings.",
       "Take a moment to follow along at your own pace. You can pause or replay any part of the video whenever you need."
     ],
-    videoUrl: "videos/intro.mp4",
-    symbol: "01",
-    thumb: "#17345c",
-    links: [
-      { label: "Getting started guide", url: "https://unbounddevices.ca/learn" },
-      { label: "Email support", url: "mailto:unbounddevices@duck.com" }
+   embedUrl: "https://peertube.org/videos/embed/arWdWRjiFjmAnm2S1pAFg4",
+symbol: "01",
+thumb: "#17345c",
+links: [
+  { label: "Getting started guide", url: "https://unbounddevices.ca/learn" },
+  { label: "Email support", url: "mailto:unbounddevices@duck.com" }
     ]
+
   },
-  {
-    id: "apps",
-    title: "Included Apps",
-    category: "Getting started",
-    duration: "12:01",
-    summary: "Learn about the apps on your Unbound Device",
-    description: [
-      "This guide shows all the included apps on your phone",
-      "Jitsi Meet Address: https://meet.systemli.org/"
-    ],
-    videoUrl: "videos/apps.mp4",
-    symbol: "02",
-    thumb: "#24365c",
-    links: [{ label: "Chat on SimpleX", url: "https://smp18.simplex.im/a#TWNyU8egV7J6OY6qw7JppBQLDJ8WrE1M6-O26ZynOtY" }]
-  },
+
   {
     id: "messages",
     title: "Transfer Message History",
@@ -44,8 +29,8 @@ const videos = [
       "Move contacts and message history from your old phone to your new one.",
       "If on iPhone, turn off FaceTime and iMessage in Settings before switching SIM cards, or use the link below."
     ],
-    videoUrl: "videos/messages.mp4",
-    symbol: "03",
+    embedUrl: "https://peertube.org/videos/embed/sRTMrdmDUviCmLuxJjyYc2",
+    symbol: "02",
     thumb: "#183f55",
     links: [{ label: "Deregister iMessage", url: "https://selfsolve.apple.com/deregister-imessage/?locale=en_CA" }]
   },
@@ -59,8 +44,8 @@ const videos = [
       "Some banking apps (or any app) refuse to work without special settings.",
       "Learn what settings to allow in this video, and view the Banking App Compatibility Guide below."
     ],
-    videoUrl: "videos/banking.mp4",
-    symbol: "04",
+    embedUrl: "https://peertube.org/videos/embed/dzTrEro2V3YVSo6u9D22SU",
+    symbol: "03",
     thumb: "#383052",
     links: [{ label: "Banking App Compatibility", url: "https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/" }]
   },
@@ -143,13 +128,16 @@ function renderWatchPage() {
 
   const player = document.querySelector("#player-frame");
 
-  if (video.videoUrl) {
-    player.innerHTML = `
-      <video controls playsinline preload="metadata">
-        <source src="${video.videoUrl}" type="video/mp4">
-        Sorry, your browser can’t play this video.
-      </video>`;
-  }
+if (video.embedUrl) {
+  player.innerHTML = `
+    <iframe
+      src="${video.embedUrl}"
+      title="${video.title}"
+      allow="fullscreen; autoplay; encrypted-media; picture-in-picture"
+      allowfullscreen
+      loading="lazy">
+    </iframe>`;
+}
 
   const related = videos.filter(item => item.id !== video.id).slice(0, 4);
   document.querySelector("#related-list").innerHTML = related.map(item => `
